@@ -1,4 +1,14 @@
-# **Report Version Log**
+# **Student Outcome**
+
+<p style="text-align: justify;">
+  El curso contribuye al cumplimiento del Student Outcome de ABET:
+</p>
+
+> ABET - EAC - Student Outcome 7
+
+<p style="text-align: justify;">
+  <b>Criterio:</b> La capacidad de adquirir y aplicar nuevos conocimientos según sea necesario, utilizando estrategias de aprendizaje apropiadas
+</p>
 
 <table style="width: 100%; border-collapse: collapse; margin: auto; table-layout: fixed;">
   <colgroup>
@@ -119,266 +129,244 @@
     <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Elaboración de Software Architecture y Tactical-Level Domain-Driven Design, incluyendo Context Level Diagrams, Container Level Diagrams, Deployment Diagrams, capas del sistema, Component Level Diagrams, Code Level Diagrams y Database Design Diagram.</td>
   </tr>
 
-  <!-- Espino Rossi, Victor Manuel -->
   <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">1.0.17</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">18/09/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Elaboración de Lean UX Problem Statements y Lean UX Assumptions a partir del problema identificado y de las necesidades de los segmentos objetivo.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">1.0.18</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">18/09/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Formulación de Lean UX Hypothesis Statements y desarrollo del Lean UX Canvas, relacionando resultados esperados, usuarios, beneficios y aprendizajes del proyecto.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">1.0.19</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">18/09/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo de Competitors y Competitive Analysis frente a SmartSense, SenseAnywhere y Monnit, considerando sus principales características y su posicionamiento en el mercado.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">1.0.20</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">18/09/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Elaboración de Strategies and Tactics Against Competitors, considerando estrategias ofensivas, adaptativas, defensivas y de supervivencia, y redacción de las Conclusions del informe.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.1</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/09/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Corrección de User Stories y Acceptance Criteria de AV1, ajustando los criterios para que sean verificables, mantengan la estructura Given-When-Then y representen adecuadamente los escenarios funcionales del producto.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.2</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/09/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión de los artefactos previos de Domain-Driven Design, Bounded Contexts y C4 Model para verificar su coherencia con la implementación y las decisiones técnicas consideradas para TB1.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.3</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/09/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo de la introducción de Product Implementation & Validation y documentación de Software Configuration Management para establecer las decisiones y convenciones aplicadas durante la implementación.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.4</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Corrección y actualización de los User Personas de AV1, asegurando que cada arquetipo represente de manera clara un segmento objetivo, sus necesidades, comportamientos y características obtenidas de las entrevistas.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.5</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Mejora del Interview Analysis de AV1 mediante la incorporación de porcentajes, comparaciones entre segmentos y análisis cuantitativo de las características objetivas y subjetivas identificadas.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.6</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Corrección del Problem Statement y de los Lean UX Hypothesis Statements de AV1 de acuerdo con la estructura establecida para el proyecto, manteniendo coherencia con los segmentos y necesidades identificadas.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.7</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Reestructuración del Product Backlog para cuatro Sprints, priorizando las User Stories por valor para el negocio, importancia y precedencia, y revisando la Requirements Specification asociada.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.8</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">02/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión del User Task Matrix, User Journey Maps y Empathy Maps de AV1 para mantener consistencia entre los hallazgos de investigación, necesidades de los segmentos y artefactos de experiencia de usuario.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.9</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">02/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo de Product Design y Style Guidelines, definiendo los lineamientos visuales generales que orientan la consistencia entre el Landing Page y las aplicaciones móviles de SafeLab.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.10</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">02/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo de Searching Systems y Navigation Systems, definiendo mecanismos de búsqueda, filtros, recorridos y criterios de navegación para facilitar el acceso a la información en la solución.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.11</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">02/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de Software Development Environment Configuration y Source Code Management, incluyendo herramientas de trabajo, repositorios, GitFlow, convenciones de ramas y uso de Conventional Commits.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.12</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">03/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo de Landing Page UI Design, incluyendo la documentación del Landing Page Wireframe y Landing Page Mock-up y su relación con los lineamientos de diseño establecidos para el producto.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.13</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">03/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo de Mobile Applications UX/UI Design mediante la elaboración y documentación de Mobile Application Wireframes y Wireflow Diagrams, manteniendo trazabilidad con los User Goals identificados.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.14</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">03/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo de Information Architecture, Organization Systems, Labelling Systems y SEO Tags and Meta Tags para estructurar y representar adecuadamente el contenido del Landing Page y las aplicaciones.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.15</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">03/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Preparación de Validation Interviews mediante el diseño de las sesiones, registro de evidencias y estructuración de las evaluaciones según heurísticas de usabilidad, arquitectura de información y diseño inclusivo.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.16</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">04/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de Source Code Style Guide & Conventions y Software Deployment Configuration, verificando su correspondencia con los repositorios, tecnologías, convenciones de código y proceso de despliegue reales.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.17</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">04/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Elaboración de Sprint Planning 1 y Sprint Backlog 1, estableciendo el Sprint Goal, las User Stories seleccionadas, Work-Items, estimaciones, responsables y estado de las actividades previstas para TB1.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.18</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">05/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo y documentación de Mobile Application Mock-ups, User Flow Diagrams y Prototyping, además de la organización de Development Evidence y Execution Evidence correspondientes al Sprint Review.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.19</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">05/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Organización de Testing Suite Evidence for Sprint Review y Team Collaboration Insights during Sprint, reuniendo evidencias de pruebas, participación y colaboración desarrolladas durante el Sprint 1.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">2.0.20</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">06/10/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de Aspect Leaders and Collaborators, Services Documentation Evidence y Software Deployment Evidence for Sprint Review, consolidando evidencias reales de servicios, colaboración y despliegue del Sprint 1.</td>
+    <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
+      <b>Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.</b>
+    </td>
+    <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
+        <b>Carlos Lavado, Ever Giusephi</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, actualicé y amplié mis conocimientos sobre Domain-Driven Design para modelar el dominio de la solución tanto en el nivel estratégico como en el táctico. Apliqué Big Picture Event Storming, Ubiquitous Language, Candidate Context Discovery, Domain Message Flows Modeling, Bounded Context Canvases y Context Mapping para identificar eventos, responsabilidades y relaciones entre los contextos del negocio. Asimismo, reforcé mis conocimientos de arquitectura de software mediante la elaboración de Context Level Diagrams, Container Level Diagrams, Deployment Diagrams, Component Level Diagrams, Code Level Diagrams y Database Design Diagram, procurando mantener coherencia entre el dominio, las capas de la aplicación y la persistencia de datos.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, actualicé mis conocimientos sobre Software Configuration Management, Git/GitHub, GitFlow y despliegue al revisar los repositorios de SafeLab y su organización durante los Sprints 1 y 2. También contrasté la documentación técnica con la arquitectura basada en DDD, Bounded Contexts y C4 Model, y revisé la correspondencia entre las configuraciones del backend, la aplicación móvil y la Landing Page.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reforcé mis conocimientos en gestión de configuración y despliegue al revisar la documentación de los repositorios, las ramas de integración y las convenciones utilizadas por el equipo. También trabajé en la organización de las evidencias técnicas del Sprint 2, procurando que lo descrito sobre el backend, la aplicación móvil y la Landing Page fuera consistente con los artefactos del proyecto.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, profundicé en la relación entre arquitectura, servicios y documentación técnica al revisar el alcance del Sprint 3, centrado en datos históricos, reportes y tendencias. Este trabajo me permitió relacionar los Bounded Contexts de SafeLab con las operaciones de consulta y exportación que requiere la solución, diferenciando las funcionalidades previstas de aquellas que necesitan evidencias de integración.
+      <br><br>
+      <hr>
+        <b>Espino Rossi, Victor Manuel</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, actualicé y profundicé mis conocimientos sobre Lean UX al aplicarlo en un dominio nuevo. Reforcé la formulación del Problem Statement, la clasificación de supuestos en User, Business y Feature Assumptions, y su transformación en Hypothesis Statements vinculados con resultados medibles. Para la sección Competitors, profundicé en la elaboración de matrices de análisis competitivo y en la definición de estrategias ofensivas, adaptativas, defensivas y de supervivencia. Este trabajo también requirió investigar a SmartSense, SenseAnywhere y Monnit, así como familiarizarme con la cadena de frío clínica y con requisitos de trazabilidad relacionados con DIGEMID e ISO 15189.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, reforcé mis conocimientos sobre Style Guidelines, arquitectura de información, SEO y documentación de servicios a partir de los entregables de los Sprints 1 y 2. Revisé la consistencia entre la Landing Page, los flujos móviles y los contratos de la API, especialmente en los módulos de organización, monitoreo y alertas.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reforcé mis conocimientos sobre consistencia visual, accesibilidad e información estructurada al revisar las Style Guidelines, el contraste de colores y la relación entre las interfaces móviles y la Landing Page. También revisé la documentación de los servicios RESTful y el uso de Swagger/OpenAPI como referencia para describir los contratos del backend del Sprint 2.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, amplié mis conocimientos sobre la documentación de servicios orientados a consultas históricas y generación de reportes. Relacioné los requerimientos del Sprint 3 con los datos que deben presentar las pantallas de reportes, dashboard y tendencias, prestando atención a que las descripciones funcionales y técnicas utilicen los mismos conceptos.
+      <br><br>
+      <hr>
+        <b>Garcia Cerpa, Braden Raid</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, actualicé mis conocimientos sobre Needfinding y diseño de entrevistas para elaborar los guiones destinados a los segmentos Laboratorios de Hospitales y Empresas Farmacéuticas. Aprendí a identificar variables objetivas y subjetivas y a convertir los resultados en información verificable para los User Personas, sustentando las características de cada perfil con porcentajes, rangos y evidencias de las entrevistas. También investigué el uso de dataloggers USB y los requisitos de trazabilidad de DIGESA, DIRESA y DIGEMID para formular preguntas pertinentes al dominio. Finalmente, reforcé la organización de evidencias académicas mediante la elaboración de Interview Recording, Interview Analysis y Annexes.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, profundicé en investigación de usuarios, pruebas de software y validación heurística, tomando como referencia las funcionalidades desarrolladas y planificadas en los Sprints 1 y 2. También revisé la organización de las evidencias de testing y los registros de entrevistas para relacionarlos con los requisitos de monitoreo, alertas e incidentes.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, profundicé en los criterios de calidad de software y validación de interfaces al revisar la estructura de las evidencias de pruebas, las entrevistas de validación y la evaluación heurística. También reforcé la organización de hallazgos y la documentación de colaboración del equipo, diferenciando las actividades planificadas de los resultados que deben sustentarse con capturas y registros.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, reforcé mis conocimientos de pruebas y validación al analizar los escenarios que requieren las funcionalidades de consulta histórica, comparación de periodos, generación de reportes y visualización de tendencias. Este análisis me ayudó a identificar qué comportamientos deben comprobarse y cómo organizar evidencias que permitan relacionar los criterios de aceptación con los resultados del Sprint 3.
+      <br><br>
+      <hr>
+        <b>Rojas Gomez, Valeria Alexandra</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, actualicé mis conocimientos sobre definición de problemas, segmentación de usuarios y especificación de requisitos para estructurar el Solution Profile, el Background and Problem Statement y los Target Segments. Profundicé en la redacción de User Stories orientadas a necesidades verificables y en el uso de Impact Mapping para relacionar objetivos, actores, impactos y entregables. Asimismo, reforcé la organización y priorización del Product Backlog, procurando mantener trazabilidad entre la problemática identificada, las necesidades de los segmentos objetivo y las funcionalidades propuestas para la solución.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, reforcé mis conocimientos sobre Scrum mediante la elaboración y revisión de la planificación de los dos primeros Sprints. Organicé el Sprint Goal, las User Stories y sus estimaciones, y revisé la correspondencia del Product Backlog con Jira. Asimismo, apliqué conceptos de UX/UI en las pantallas de la aplicación móvil y en los contenidos de la Landing Page.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, apliqué mis conocimientos de diseño de aplicaciones móviles al revisar los User Flow Diagrams, wireflows, wireframes y mock-ups, considerando las observaciones recibidas. También trabajé en la organización de evidencias de ejecución de las pantallas relacionadas con alertas, incidentes y consulta de equipos del Sprint 2, buscando conservar su relación con los requerimientos establecidos.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, reforcé mis conocimientos de UX/UI para flujos de consulta y análisis al revisar la navegación necesaria para acceder a datos históricos, seleccionar fechas, generar reportes y visualizar indicadores del dashboard. Relacioné estas funcionalidades con las pantallas existentes y con los criterios de aceptación para mantener una experiencia comprensible y consistente.
+      <br><br>
+      <hr>
+        <b>Vara Velásquez, Oscar Fernando</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, aprendí a aplicar técnicas de Needfinding como User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping mediante UXPressia, una herramienta que no había utilizado anteriormente. Actualicé mis conocimientos sobre la transformación de datos cualitativos obtenidos en entrevistas en artefactos estructurados de investigación UX, representando con precisión las necesidades, tareas, motivaciones y puntos de dolor de los segmentos Laboratorios de Hospitales y Empresas Farmacéuticas. Además, relacioné cada artefacto con los hallazgos del Interview Analysis para asegurar su sustento y coherencia dentro del informe.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, actualicé y apliqué mis conocimientos sobre Mobile UX/UI mediante la revisión de wireframes, wireflows, mock-ups, User Flow Diagrams y prototipos vinculados a los dos primeros Sprints. Presté especial atención a la navegación de monitoreo, la consulta de equipos y las funcionalidades de alertas para conservar la trazabilidad con los User Personas y los requisitos.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, amplié mis conocimientos sobre Scrum y trazabilidad de requisitos al organizar el Sprint Planning 2 y su Sprint Backlog. Revisé la distribución de las 18 User Stories y sus 55 Story Points en Jira, además de la relación entre objetivos, actividades y responsables. También reforcé la consolidación del Student Outcome y la revisión de las conclusiones, referencias y evidencias del informe.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, continué aplicando Scrum a la planificación y documentación del Sprint 3, formado por 16 User Stories y 57 Story Points. Organicé las historias relacionadas con datos históricos, reportes, dashboard y tendencias, y revisé su correspondencia con el Product Backlog y Jira. Este trabajo fortaleció mi capacidad para mantener la trazabilidad entre los requisitos y la documentación de cada incremento.
+      <br><br>
+    </td>
+    <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, el equipo adquirió y actualizó conocimientos en investigación de usuarios, Lean UX, análisis competitivo, especificación de requisitos, Domain-Driven Design y arquitectura de software. La aplicación articulada de entrevistas, artefactos de Needfinding, User Stories, Impact Mapping, Product Backlog, Event Storming y diagramas de arquitectura permitió transformar la información del dominio de la cadena de frío clínica en decisiones fundamentadas para el proyecto. En conjunto, el equipo evidenció la capacidad de investigar, seleccionar y aplicar conceptos, herramientas y buenas prácticas pertinentes para construir una propuesta de solución coherente con las necesidades de sus segmentos objetivo.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, el equipo aplicó conocimientos de gestión ágil, diseño, implementación y documentación en los dos primeros Sprints de SafeLab. La revisión de los artefactos permitió relacionar el Product Backlog con las interfaces, los servicios RESTful y las evidencias técnicas, además de identificar aspectos que requerían validación adicional antes de considerar completo cada incremento.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, el equipo reforzó sus conocimientos en gestión de configuración, documentación de servicios, diseño UX/UI, pruebas y planificación ágil. Las responsabilidades asignadas permitieron revisar la coherencia entre los artefactos del proyecto y organizar el alcance de las funcionalidades de alertas e incidentes del Sprint 2.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, el equipo profundizó en los conocimientos necesarios para abordar el análisis de datos históricos, los reportes y la visualización de indicadores del Sprint 3. La organización de las User Stories y de sus criterios de aceptación permitió identificar las actividades técnicas y de validación que requieren sustento en la implementación y en las evidencias del informe.
+      <br><br>
+    </td>
   </tr>
 
-  <!-- AV2 / Sprint 2 - Versiones 3.0.x -->
   <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.1</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">06/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de Sprint Planning 2 con el objetivo del Sprint, la selección de User Stories y la organización de las responsabilidades del equipo para la entrega AV2.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.2</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">06/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de la refactorización de SafeLab Platform API y de la integración de los servicios RESTful utilizados por las aplicaciones móvil y web.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.3</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">06/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Incorporación de Testing Suite Evidence for Sprint Review mediante la descripción de las pruebas unitarias correspondientes a los servicios de alertas e incidentes.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.4</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">07/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Registro de los avances de refactorización de la aplicación móvil nativa, incluyendo autenticación, multitenencia y autorización basada en roles (RBAC).</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.5</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">07/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Elaboración de Aspect Leaders and Collaborators del Sprint 2, identificando los roles de liderazgo y colaboración para los aspectos incluidos en AV2.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.6</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">07/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Organización y documentación de Sprint Backlog 2, relacionando las User Stories con sus tareas, responsables, estimaciones y estados de avance.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.7</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">08/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de la documentación técnica del backend sobre persistencia en PostgreSQL, migraciones Flyway y uso del perfil JSON Server en el entorno de desarrollo.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.8</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">08/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Preparación de Execution Evidence del Sprint 2 mediante la recopilación de capturas de las pantallas principales de la aplicación móvil SafeLab.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.9</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">08/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de los escenarios de pruebas de integración de la API para verificar la interacción entre los servicios de alertas e incidentes.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.10</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">08/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Incorporación de evidencias sobre la refactorización de la aplicación web y su integración con los contratos RESTful del backend de SafeLab.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.11</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">09/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de Services Documentation Evidence con la explicación de endpoints RESTful, contratos OpenAPI y capturas de su documentación en Swagger.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.12</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">09/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión del Product Backlog y sus evidencias en Jira para mantener la correspondencia entre la planificación del Sprint 2, las historias priorizadas y la documentación del informe.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.13</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">09/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Consolidación de Development Evidence for Sprint Review, relacionando los avances de Mobile, Web y API con las versiones integradas y sus repositorios de código.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.14</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">09/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Registro de pruebas de aceptación basadas en BDD para la User Story US62 y organización de sus resultados en la sección Testing Suite Evidence del Sprint 2.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.15</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">10/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo del diseño de entrevistas de validación, definiendo las tareas y los flujos de interacción a evaluar en la aplicación móvil y la Landing Page.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.16</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">10/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Descripción de los recorridos de navegación y funcionalidades visibles en las capturas, vinculando Execution Evidence con los resultados funcionales del Sprint 2.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.17</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">10/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de Software Deployment Evidence con la configuración de publicación y las verificaciones de integración consideradas para los productos de SafeLab.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.18</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">11/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión de contraste visual, Style Guidelines e Information Architecture en el capítulo III para mantener consistencia con las funcionalidades documentadas en AV2.</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.19</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">11/11/2026</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
-    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización del Student Outcome 7 con las acciones y reflexiones individuales de AV2 para ambos criterios específicos, junto con las conclusiones grupales y las conclusiones generales de la entrega.</td>
+    <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
+      <b>Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.</b>
+    </td>
+    <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
+        <b>Carlos Lavado, Ever Giusephi</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, reconocí que la construcción de una arquitectura coherente requiere aprendizaje continuo, debido a que los límites del dominio, las responsabilidades de cada contexto y las decisiones técnicas evolucionan conforme se comprende mejor el problema. La elaboración y revisión de los modelos de Domain-Driven Design y de los diagramas de arquitectura me permitió identificar la necesidad de profundizar permanentemente en patrones de diseño, modelado UML, diseño de bases de datos y arquitecturas para aplicaciones móviles. Esta experiencia confirmó que la calidad de una solución no depende únicamente de dominar herramientas, sino también de revisar, contrastar y actualizar los modelos a medida que aparecen nuevos hallazgos y requisitos.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, reconocí que mantener coherentes los repositorios y los despliegues a lo largo de dos Sprints exige aprendizaje continuo sobre control de versiones, configuración y arquitectura. La revisión de cambios en distintos productos me mostró la importancia de comprobar el estado real de cada componente antes de actualizar su documentación.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocí que mantener coherentes los repositorios, la documentación y los despliegues exige revisar continuamente los cambios técnicos. La evolución del backend y de la aplicación móvil me mostró la importancia de contrastar las configuraciones reales antes de documentarlas y de seguir aprendiendo herramientas de integración y control de versiones.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, comprendí que incorporar datos históricos y reportes requiere seguir profundizando en la relación entre persistencia, servicios RESTful y arquitectura. También identifiqué la necesidad de verificar continuamente qué componentes están implementados y cuáles siguen siendo parte de la planificación, para mantener una documentación técnica precisa.
+      <br><br>
+      <hr>
+        <b>Espino Rossi, Victor Manuel</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, reconocí que formular hipótesis y estrategias competitivas sustentables exige un aprendizaje permanente que trasciende lo revisado en clase. Fue necesario investigar el dominio de la cadena de frío clínica, el marco regulatorio peruano y el mercado internacional de plataformas de monitoreo. También comprendí que la documentación requiere revisiones sucesivas conforme se consolidan los hallazgos de las entrevistas y del análisis competitivo. A partir de esta experiencia, identifiqué la necesidad de seguir fortaleciendo mis conocimientos en Domain-Driven Design y desarrollo de aplicaciones móviles nativas para contribuir adecuadamente en las siguientes etapas del proyecto.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, reconocí que las decisiones de diseño y arquitectura de información deben revisarse conforme se incorporan nuevas funcionalidades. El paso del monitoreo inicial a las alertas y consultas del Sprint 2 me permitió identificar la necesidad de seguir aprendiendo sobre accesibilidad, consistencia de interfaces y documentación de servicios.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocí que la accesibilidad, la arquitectura de información y la documentación de APIs requieren actualización constante, especialmente cuando se modifican pantallas o contratos de servicios. Esta revisión me ayudó a comprender la importancia de contrastar las decisiones de diseño con el comportamiento real de cada producto.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, identifiqué que las pantallas de análisis histórico y reportes presentan nuevas necesidades de claridad, filtrado y consistencia en los datos. Esto reforzó mi interés por continuar aprendiendo sobre diseño de información y documentación de servicios, para facilitar la integración entre el backend y las interfaces de SafeLab.
+      <br><br>
+      <hr>
+        <b>Garcia Cerpa, Braden Raid</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, reconocí que la calidad de la investigación dependía de conocimientos que debía adquirir antes y durante su ejecución. Por ello, revisé el enunciado del curso, la rúbrica y referencias académicas para mejorar el diseño y análisis de las entrevistas. Cuando parte de la información fue obtenida mediante un guion diferente, fue necesario revisar los registros y actualizar los resúmenes y estadísticas del segmento correspondiente. Esta situación demostró que la documentación requiere validación continua y capacidad de adaptación. Asimismo, identifiqué la necesidad de seguir fortaleciendo mis conocimientos en herramientas de investigación UX y en Domain-Driven Design.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, comprendí que la calidad del software requiere mantener actualizados los criterios de prueba y validación conforme cambian los requisitos. La evolución desde el monitoreo inicial hacia la gestión de alertas e incidentes reforzó la necesidad de investigar técnicas de testing, entrevistas y evaluación heurística para los distintos flujos del producto.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, comprendí que la validación del software no termina al implementar una funcionalidad. Es necesario definir casos de prueba adecuados, conservar sus resultados y contrastarlos con las necesidades de los usuarios, por lo que considero importante seguir fortaleciendo mis conocimientos en testing, entrevistas y evaluación heurística.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, reconocí que los reportes, las exportaciones y los cálculos de tendencias requieren pruebas específicas que no pueden darse por aprobadas únicamente porque una pantalla exista. Esta experiencia reforzó la necesidad de seguir aprendiendo técnicas de pruebas y de documentar resultados verificables antes de emitir conclusiones sobre el funcionamiento del sistema.
+      <br><br>
+      <hr>
+        <b>Rojas Gomez, Valeria Alexandra</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, reconocí que la gestión de requisitos constituye un proceso iterativo que debe actualizarse a medida que se obtiene nueva información de los usuarios y del negocio. La elaboración del Solution Profile, los Target Segments, las User Stories, el Impact Mapping y el Product Backlog evidenció la necesidad de revisar continuamente la relación entre el problema, los objetivos y las funcionalidades propuestas. Esta experiencia me permitió identificar la importancia de seguir aprendiendo técnicas de levantamiento, validación y priorización de requisitos para reducir ambigüedades y contribuir al desarrollo de soluciones de software pertinentes y sostenibles.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+       Durante la TB1, reconocí que gestionar los dos primeros Sprints requiere revisar continuamente la priorización, las estimaciones y la relación entre las historias y su implementación. Esto me motivó a fortalecer mis conocimientos de Scrum y trazabilidad, diferenciando los elementos planificados de las funcionalidades y evidencias efectivamente disponibles.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocí que mejorar una interfaz implica revisar constantemente las observaciones recibidas y contrastar los flujos diseñados con las pantallas disponibles. El trabajo con artefactos UX/UI y evidencias de ejecución me permitió comprender que la claridad de la navegación debe comprobarse durante cada incremento.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, comprendí que la incorporación de filtros temporales, datos históricos y gráficos demanda nuevos criterios de usabilidad. Por ello, identifiqué la necesidad de continuar aprendiendo sobre visualización de información, navegación móvil y accesibilidad para evitar que las funcionalidades analíticas dificulten las tareas de los usuarios.
+      <br><br>
+      <hr>
+        <b>Vara Velásquez, Oscar Fernando</b>
+      <br><br>
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, reconocí que dominar nuevas herramientas de investigación y diseño como UXPressia es esencial para el crecimiento profesional en el desarrollo de productos de software. La elaboración y revisión de los artefactos de Needfinding demostró que la investigación UX exige adaptar continuamente los métodos y representaciones a la evidencia obtenida de los usuarios. Esta experiencia reforzó la necesidad de aprender nuevas metodologías y plataformas más allá de lo revisado en clase, con el propósito de seleccionar las estrategias que mejor respondan a cada etapa del proyecto y a las características de los segmentos analizados.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, comprendí que el diseño UX/UI debe evolucionar junto con las funcionalidades implementadas y planificadas. La revisión de los flujos de monitoreo, consulta de equipos y alertas me permitió reconocer la importancia de seguir aprendiendo sobre navegación móvil y validación de prototipos para responder a las necesidades de los usuarios.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocí que gestionar un Sprint no consiste únicamente en distribuir historias, sino también en asegurar que sus estimaciones, responsables y actividades estén alineados con los objetivos del equipo. La revisión del Product Backlog y Jira me permitió identificar la necesidad de fortalecer continuamente mis conocimientos de planificación ágil y seguimiento del trabajo.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, comprendí que el seguimiento de las 16 historias del Sprint 3 requiere distinguir entre trabajo planificado, implementación realizada y evidencia disponible. Esto reforzó la importancia de continuar aprendiendo técnicas de estimación, validación de criterios de aceptación y trazabilidad para que la documentación del proyecto represente con precisión su avance.
+      <br><br>
+    </td>
+    <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
+        <b><i>AV1</i></b>
+      <br>
+        Durante la AV1, el equipo reconoció que el desarrollo profesional y la construcción de soluciones de software requieren aprendizaje permanente, revisión crítica y adaptación a nueva evidencia. Las actividades realizadas demandaron investigar el dominio, aprender herramientas especializadas y actualizar los artefactos conforme evolucionó la comprensión del problema. Como resultado, el equipo identificó áreas que deberán fortalecerse durante las siguientes entregas, entre ellas investigación UX, validación y priorización de requisitos, Domain-Driven Design, arquitectura de software y desarrollo de aplicaciones móviles. Esto demuestra una disposición colectiva para continuar aprendiendo y aplicar oportunamente nuevos conocimientos en beneficio del proyecto.
+      <br><br>
+        <b><i>TB1</i></b>
+      <br>
+        Durante la TB1, reconocimos que los Sprints 1 y 2 exigieron aprendizaje continuo para mantener coherentes requisitos, diseños, servicios y planificación. Las correcciones y revisiones realizadas permitieron identificar áreas que deben seguir fortaleciéndose, especialmente integración de componentes, pruebas verificables y seguimiento preciso de avances.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocimos la necesidad de actualizar permanentemente nuestros conocimientos para responder a las observaciones del proyecto y mantener coherentes los requerimientos, el diseño, las pruebas y la documentación. La distribución de responsabilidades también evidenció la importancia de coordinar las revisiones entre integrantes.
+      <br><br>
+        <b><i>AV3</i></b>
+      <br>
+        Durante la AV3, comprendimos que las funcionalidades de análisis y reportes exigen continuar aprendiendo sobre tratamiento de datos, experiencia de usuario, servicios y pruebas. Asimismo, identificamos que la planificación debe contrastarse con evidencias reales antes de considerar completado un incremento, fortaleciendo nuestro criterio técnico y nuestro trabajo colaborativo.
+      <br><br>
+    </td>
   </tr>
 
 </table>
