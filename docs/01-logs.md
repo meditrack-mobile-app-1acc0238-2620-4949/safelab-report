@@ -381,4 +381,138 @@
     <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización del Student Outcome 7 con las acciones y reflexiones individuales de AV2 para ambos criterios específicos, junto con las conclusiones grupales y las conclusiones generales de la entrega.</td>
   </tr>
 
+  <!-- TB2 / Sprint 3 - Versiones 4.0.x -->
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.1</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión del alcance de TB2 y actualización de Sprint Planning 3, objetivos y responsabilidades a partir del Product Backlog y de la versión final de SafeLab.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.2</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de la consolidación de la aplicación Android nativa en Kotlin, incluyendo autenticación, navegación y ejecución de funcionalidades principales.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.3</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Incorporación al reporte del desarrollo de interfaces y navegación de SafeLab Flutter, manteniendo coherencia con la experiencia Android.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.4</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Registro de las funcionalidades de alertas e incidentes disponibles en Flutter y de los escenarios de uso previstos para el Sprint Review.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.5</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Organización de capturas y recorridos para evidenciar las funcionalidades móviles y sus pantallas de reportes y consulta histórica.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.6</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de la descripción de integración entre Android Kotlin, la API RESTful de Spring Boot y la persistencia de SafeLab en PostgreSQL.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.7</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización del Product Backlog y Sprint Backlog 3 con la trazabilidad entre User Stories, responsabilidades y resultados previstos para TB2.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.8</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión de las interfaces de organización del monitoreo, consulta de equipos y navegación por permisos en la versión Flutter.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.9</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de la interacción de las acciones sobre alertas e incidentes con los contratos RESTful y sus restricciones de acceso.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.10</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">30/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Descripción de los flujos de creación, consulta, actualización y eliminación (CRUD), diferenciando los datos persistidos de las vistas demostrativas.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.11</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Registro del flujo de registro de cuentas, autenticación y administración de perfiles en Flutter, junto con la consulta de los Términos y Condiciones.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.12</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Preparación de la sección de distribución y demostración de la aplicación mediante Firebase App Distribution, sujeta a la verificación de la invitación a los evaluadores.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.13</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de los apartados de internacionalización EN/ES, contraste visual, accesibilidad e Information Architecture asociados a Flutter.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.14</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión de PostgreSQL, migraciones Flyway y correspondencia de los registros con las operaciones ejecutadas por los clientes móviles.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.15</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Elaboración de la síntesis de pruebas funcionales, unitarias y de integración que sustentan Testing Suite Evidence de TB2.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.16</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Descripción de las pantallas del dashboard y de administración de organizaciones en Flutter, relacionándolas con el seguimiento del Sprint 3.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.17</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de Development Evidence y Services Documentation Evidence con los componentes Kotlin, Spring Boot, Swagger y sus contratos de integración.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.18</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Consolidación de Execution Evidence con capturas, navegación y demostración de datos históricos, exportación y operaciones disponibles en la aplicación.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.19</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión de la documentación de servicios RESTful y su correspondencia con las pantallas y componentes visuales implementados.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.20</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de Software Deployment Evidence y de las verificaciones técnicas requeridas para demostrar la solución móvil conectada al backend.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.21</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Incorporación de las acciones individuales de TB2 en los dos criterios de Student Outcome 7 y actualización de las conclusiones grupales.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">4.0.22</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">01/12/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización del contenido final del informe y coordinación de la documentación del Trabajo Final, incluyendo conclusiones y revisión de entregables.</td>
+  </tr>
+
 </table>
