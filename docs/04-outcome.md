@@ -40,6 +40,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, actualicé mis conocimientos sobre integración de aplicaciones móviles y web con servicios RESTful al refactorizar la aplicación móvil e incorporar autenticación, multitenencia y control de acceso basado en roles (RBAC). También reforcé el uso de PostgreSQL y Flyway para gestionar la persistencia y las migraciones del backend, junto con la configuración de JSON Server para escenarios de desarrollo. Apliqué estos conocimientos en la integración de los componentes de SafeLab y en la elaboración de las evidencias de desarrollo y despliegue del Sprint 2, vinculando los cambios técnicos con el informe y los repositorios del proyecto.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, consolidé mi aprendizaje sobre desarrollo Android nativo en Kotlin y arquitectura de integración al completar los flujos principales de SafeLab y vincularlos con la SafeLab Platform API. Apliqué servicios RESTful de Spring Boot, persistencia en PostgreSQL y revisión de migraciones Flyway para comprobar operaciones de creación, consulta, actualización y eliminación. Además, relacioné el comportamiento de la aplicación con las evidencias de desarrollo, servicios y despliegue del Sprint 3, diferenciando las funcionalidades verificadas de aquellas pendientes de demostración. Esta experiencia reforzó mi capacidad para conectar arquitectura, implementación y documentación técnica en una solución móvil integral.
       <br><br>
       <hr>
         <b>Espino Rossi, Victor Manuel</b>
@@ -55,6 +58,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, reforcé mis conocimientos sobre planificación colaborativa y trazabilidad de responsabilidades al elaborar la matriz Aspect Leaders and Collaborators (LACX) del Sprint 2. Profundicé en OpenAPI y Swagger para documentar y registrar evidencias de los servicios RESTful. Asimismo, apliqué criterios de contraste visual, Style Guidelines e Information Architecture en la revisión del capítulo III, procurando que las decisiones de diseño y los contratos de los servicios resultaran comprensibles y consistentes con las funcionalidades de SafeLab.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, amplié mis conocimientos de Dart y Flutter al trabajar en las interfaces y la navegación multiplataforma de SafeLab, especialmente en la organización del monitoreo y la consulta de equipos. Apliqué criterios de diseño visual, arquitectura de información y accesibilidad para conservar coherencia con la experiencia Android. Asimismo, reforcé mis conocimientos de internacionalización EN/ES y de contratos RESTful, relacionando las pantallas con los servicios disponibles y documentando cómo los permisos condicionan las opciones de navegación. Esto me permitió trasladar conceptos de diseño y documentación técnica a una implementación multiplataforma.
       <br><br>
       <hr>
         <b>Garcia Cerpa, Braden Raid</b>
@@ -70,6 +76,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, profundicé mis conocimientos de aseguramiento de la calidad al preparar las evidencias de pruebas de la SafeLab Platform API. Revisé el propósito y la aplicación de las pruebas unitarias, de integración y de aceptación basadas en BDD, y relacioné sus resultados con los servicios de alertas e incidentes de la User Story US62. Este trabajo me permitió fortalecer la documentación de escenarios comprobables y la organización de resultados para la sección Testing Suite Evidence del Sprint 2.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, profundicé mis conocimientos sobre el desarrollo de funcionalidades de alertas e incidentes en Flutter y su integración con los servicios RESTful de SafeLab. Revisé los estados, permisos y operaciones sobre los registros para estructurar escenarios de pruebas funcionales, unitarias y de integración. Organicé las evidencias de validación en Testing Suite Evidence, vinculando los casos evaluados con las necesidades del monitoreo ambiental. De esta manera apliqué prácticas de calidad de software para razonar sobre los resultados observados y los casos límite que deben revisarse antes de presentar una versión final.
       <br><br>
       <hr>
         <b>Rojas Gomez, Valeria Alexandra</b>
@@ -85,6 +94,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, amplié mis conocimientos de gestión ágil al elaborar el Sprint Planning 2, organizar el Sprint Backlog 2 y actualizar el Product Backlog con evidencias en Jira. Reforcé la relación entre objetivos del Sprint, User Stories, tareas y responsables, además de diseñar las entrevistas de validación previstas para la solución. También actualicé la sección Student Outcome y las conclusiones, integrando los avances documentados en el informe de SafeLab para mantener la trazabilidad entre planificación, actividades y resultados.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, apliqué mis conocimientos de Flutter al desarrollo de flujos de registro, autenticación y administración de perfiles, así como de pantallas de dashboard y gestión de organizaciones. Paralelamente, reforcé la planificación ágil mediante la actualización de Sprint Planning 3 y Product Backlog, vinculando las historias priorizadas con la ejecución y documentación del producto. También integré las acciones individuales y las conclusiones del Student Outcome en el informe final. Esta combinación me permitió relacionar la implementación de interfaces con la gestión de requisitos y la trazabilidad de evidencias del trabajo colaborativo.
       <br><br>
       <hr>
         <b>Vara Velásquez, Oscar Fernando</b>
@@ -100,6 +112,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, reforcé mis conocimientos sobre evaluación funcional y documentación de aplicaciones móviles al preparar la sección Execution Evidence del Sprint 2. Revisé las pantallas principales de SafeLab, sus recorridos de navegación y las funcionalidades disponibles para seleccionar y describir capturas representativas de la ejecución. Esta actividad me permitió vincular las evidencias visuales con las funcionalidades trabajadas en el Sprint y mejorar la forma de comunicar los resultados alcanzados en la aplicación móvil.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, reforcé mis conocimientos de desarrollo de aplicaciones multiplataforma con Flutter al participar en las vistas de reportes, consulta de datos históricos y exportación de información. Apliqué criterios de navegación y presentación de datos al organizar las capturas de Execution Evidence y los recorridos utilizados en la demostración móvil. También revisé la distribución de aplicaciones mediante Firebase App Distribution como medio para compartir versiones de evaluación. Estas actividades me permitieron comprender mejor cómo se vinculan la interfaz, la ejecución en dispositivos y la documentación funcional de una entrega.
       <br><br>
     </td>
     <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
@@ -114,6 +129,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, como equipo actualizamos conocimientos de integración móvil y web con servicios RESTful, autenticación y RBAC, persistencia con PostgreSQL y Flyway, documentación mediante OpenAPI/Swagger, pruebas unitarias, de integración y de aceptación BDD, y evaluación funcional de la interfaz móvil. También reforzamos la planificación ágil mediante Sprint Planning, Sprint Backlog y el seguimiento en Jira, junto con la revisión de diseño y la preparación de entrevistas de validación. Estas actividades se reflejaron en los artefactos y evidencias del Sprint 2 y nos permitieron conectar la implementación técnica, su comprobación y su documentación con las responsabilidades asignadas a cada integrante.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, como equipo profundizamos en el desarrollo móvil nativo y multiplataforma mediante Kotlin y Flutter, y en la integración con los servicios RESTful de SafeLab y su base de datos PostgreSQL. Aplicamos conocimientos de autenticación, gestión de perfiles, navegación por permisos, operaciones CRUD, monitoreo, alertas, reportes, pruebas, distribución y despliegue. Asimismo, actualizamos la planificación y las evidencias del Sprint 3 para relacionar cada responsabilidad con resultados explicables. Concluimos que una solución móvil completa requiere combinar conocimientos de arquitectura, implementación, usabilidad, calidad y documentación, y contrastarlos con el funcionamiento observable en un dispositivo.
       <br><br>
     </td>
   </tr>
@@ -136,6 +154,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, reconocí que integrar varios productos de software exige mantener un aprendizaje permanente sobre seguridad, autenticación, autorización, persistencia y compatibilidad de servicios. La refactorización de las aplicaciones y del backend me mostró la importancia de revisar continuamente los contratos RESTful, las migraciones de base de datos y la configuración de despliegue. Por ello, considero necesario seguir profundizando en pruebas automatizadas, integración continua y administración segura de entornos para que las siguientes versiones de SafeLab sean verificables y mantenibles.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, reconocí que el aprendizaje permanente es fundamental para mantener la coherencia entre una aplicación Android, la API que consume y los datos que persiste. La integración de Kotlin, Spring Boot, PostgreSQL y mecanismos de autorización me mostró que las tecnologías evolucionan y que una función solo está completa cuando puede verificarse desde la interfaz hasta la base de datos. Por ello, identifico como prioridades de formación continua la seguridad móvil, la automatización de pruebas, la integración y entrega continuas y el mantenimiento de APIs, competencias necesarias para liderar soluciones profesionales sostenibles.
       <br><br>
       <hr>
         <b>Espino Rossi, Victor Manuel</b>
@@ -151,6 +172,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, comprendí que documentar servicios y mantener coherencia entre interfaces requiere actualizar constantemente los conocimientos técnicos y de diseño. El trabajo con Swagger, la matriz LACX y las revisiones de contraste y arquitectura de información me mostró que los contratos de la API, las responsabilidades y los criterios de usabilidad pueden cambiar durante cada Sprint. Por ello, identifiqué la necesidad de seguir aprendiendo sobre accesibilidad, especificaciones OpenAPI y documentación trazable para contribuir a entregas más claras y consistentes.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, reconocí que diseñar para distintas plataformas exige revisar de manera continua las guías de Flutter, las prácticas de accesibilidad y las convenciones de internacionalización. Al adaptar pantallas, navegación y mensajes dependientes de permisos, comprendí que la consistencia visual no garantiza por sí sola la utilidad de la experiencia y que es necesario comprobarla con usuarios y con servicios reales. Esta experiencia me motivó a mantener un aprendizaje autónomo de Flutter, evaluación de usabilidad, diseño inclusivo y documentación de APIs para responder a nuevos requisitos profesionales.
       <br><br>
       <hr>
         <b>Garcia Cerpa, Braden Raid</b>
@@ -166,6 +190,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, reconocí que la calidad del software no puede garantizarse con una única clase de prueba ni con evidencias aisladas. La revisión de pruebas unitarias, de integración y de aceptación BDD de los servicios de alertas e incidentes me permitió comprender la importancia de actualizar los escenarios conforme evolucionan las reglas de negocio y los endpoints. Esta experiencia reforzó mi interés por continuar aprendiendo automatización de pruebas, diseño de casos límite y validación de integraciones para detectar fallos antes de cada entrega.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, reconocí que la lógica de alertas e incidentes requiere validaciones frecuentes porque las reglas, los permisos y las respuestas del backend pueden cambiar entre versiones. La preparación de escenarios funcionales, unitarios y de integración me permitió comprobar que una evidencia aislada no sustituye una estrategia de pruebas reproducible. Por ello, considero indispensable continuar aprendiendo automatización de pruebas, BDD, análisis de fallos y validación de integraciones, con el objetivo de detectar errores tempranamente y mejorar la confiabilidad de los productos móviles.
       <br><br>
       <hr>
         <b>Rojas Gomez, Valeria Alexandra</b>
@@ -181,6 +208,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, reconocí que la planificación de un Sprint debe revisarse a medida que evolucionan las funcionalidades y aparecen nuevas evidencias de implementación y validación. La actualización de Jira, la organización del Sprint Backlog, el diseño de entrevistas y la redacción del Student Outcome me mostraron la necesidad de perfeccionar continuamente la estimación, la priorización y el seguimiento del trabajo colaborativo. Por ello, considero importante seguir aprendiendo prácticas de gestión ágil y técnicas de validación con usuarios para mantener decisiones fundamentadas durante el proyecto.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, reconocí que desarrollar flujos de identidad y administración en Flutter exige actualizar conocimientos sobre experiencia del usuario, manejo de estados, validaciones y seguridad de datos. Asimismo, la relación entre Sprint Planning, Product Backlog y Student Outcome evidenció que la gestión ágil debe reajustarse conforme surgen resultados técnicos y necesidades de los usuarios. Esta experiencia fortaleció mi interés por seguir aprendiendo desarrollo multiplataforma, gestión de producto y técnicas de seguimiento de resultados para tomar decisiones sustentadas en proyectos futuros.
       <br><br>
       <hr>
         <b>Vara Velásquez, Oscar Fernando</b>
@@ -196,6 +226,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, reconocí que demostrar una funcionalidad móvil exige comprender tanto su comportamiento como la experiencia del usuario y la evidencia necesaria para explicarla. La selección de pantallas, la revisión de recorridos y la documentación de la ejecución me mostraron que las interfaces deben comprobarse nuevamente cuando se integran nuevos servicios o se modifica la navegación. Por ello, identifiqué la necesidad de continuar aprendiendo pruebas de aplicaciones móviles, accesibilidad y técnicas de documentación audiovisual que permitan comunicar resultados verificables.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, reconocí que la entrega profesional de una aplicación no termina con el diseño de pantallas: también exige verificar sus recorridos, preparar evidencias reproducibles y conocer los mecanismos de distribución a evaluadores. La revisión de reportes y datos históricos en Flutter y el acercamiento a Firebase App Distribution me permitieron identificar la necesidad de seguir aprendiendo publicación móvil, pruebas en dispositivos, accesibilidad y análisis de uso. Considero que estas competencias serán esenciales para transformar prototipos en productos verificables y utilizables.
       <br><br>
     </td>
     <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
@@ -210,6 +243,9 @@
         <b><i>AV2</i></b>
       <br>
         Durante la AV2, reconocimos que el aprendizaje permanente es indispensable cuando el proyecto avanza desde el diseño hacia la integración, las pruebas y la validación de una solución funcional. Las responsabilidades del Sprint 2 hicieron evidente que debemos actualizar conocimientos de seguridad y persistencia, documentación de APIs, accesibilidad, pruebas BDD, gestión ágil y evaluación móvil, y contrastarlos con las evidencias de cada entrega. Como equipo concluimos que la mejora continua requiere distribuir el aprendizaje entre los integrantes, revisar de forma crítica lo implementado y ajustar tanto los artefactos como las prácticas de trabajo para los siguientes Sprints.
+      <br><br>        <b><i>TB2</i></b>
+      <br>
+        Durante la TB2, reconocimos que una solución de software evoluciona en varios frentes simultáneos y exige aprendizaje continuo aun cuando ya existe una implementación previa. La convivencia de Kotlin, Flutter, servicios RESTful, persistencia, permisos, pruebas, documentación y distribución nos llevó a revisar decisiones técnicas y a contrastarlas con los requisitos del Trabajo Final. Como equipo concluimos que el aprendizaje autónomo, la investigación de nuevas tecnologías y la evaluación crítica de resultados son imprescindibles para desempeñarnos profesionalmente y sostener la calidad de futuras versiones de SafeLab. Esta reflexión se relaciona con el Student Outcome 7 y orienta nuestros objetivos SMART posteriores a la graduación.
       <br><br>
     </td>
   </tr>
