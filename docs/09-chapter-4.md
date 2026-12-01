@@ -5764,6 +5764,1101 @@ Feature: US63 - Provide historical data and report services
 
 <p align="center"><i>Figura: Vista histórica de actividad del repositorio frontend.</i></p>
 
+### **4.2.4. Sprint 4**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El cuarto Sprint corresponde a TB2 y se centra en la implementación de SafeLab mediante Flutter y Dart, tomando como referencia la aplicación nativa Android del repositorio <code>safelab-mobile-app</code>, etiqueta <code>av2-v2.5.3</code>. La aplicación multiplataforma reutiliza los servicios RESTful de SafeLab Platform API y mantiene la organización por Bounded Contexts. La versión examinada es <code>0.4.0+4</code>.
+</p>
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El incremento incorpora autenticación, navegación según permisos, consulta de registros operativos, acciones de gestión, exportación CSV, preferencias locales y almacenamiento SQLite para consultar sensores, equipos y alertas durante interrupciones de conectividad. La plataforma de ejecución soportada en esta versión es Android. Se distinguen los resultados de lectura comprobados en emulador de las operaciones implementadas que cuentan únicamente con pruebas simuladas.
+</p>
+
+#### **4.2.4.1. Sprint Planning 4**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El alcance del cuarto Sprint comprende la adaptación de las funcionalidades de SafeLab al cliente Flutter y su integración con los servicios existentes. El objetivo se formula a partir del incremento documentado y de los requisitos de TB2.
+</p>
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Información de la planificación del Sprint</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Número de Sprint</td>
+<td style="vertical-align: top; padding: 6px;">4</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Resumen del Sprint 3</td>
+<td style="vertical-align: top; padding: 6px;">El alcance anterior comprendió datos históricos, reportes, dashboard y tendencias ambientales. El informe del Sprint 3 diferencia la planificación y la ejecución local de una nueva publicación en producción.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Aspectos de mejora identificados en el informe anterior</td>
+<td style="vertical-align: top; padding: 6px;">Mantener la correspondencia entre historias, contratos RESTful, evidencias de ejecución y versiones publicadas.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Objetivo del Sprint 4</td>
+<td style="vertical-align: top; padding: 6px;">Nuestro enfoque es disponer de un cliente Flutter conectado a los mismos servicios que Android, con acceso según permisos, consulta de información operativa y gestión de registros autorizados.<br><br>Consideramos que permitirá al personal de laboratorios hospitalarios y empresas farmacéuticas utilizar SafeLab desde el nuevo cliente y consultar información previamente sincronizada ante un fallo de red.<br><br>Lo comprobaremos mediante inicio de sesión, consulta de sensores y equipos, exportación CSV, verificación de operaciones autorizadas, consulta sin conexión y contraste de cambios entre ambos clientes.</td>
+</tr>
+</tbody>
+</table>
+
+#### **4.2.4.2. Aspect Leaders and Collaborators**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La organización funcional toma como referencia los aspectos y responsables registrados en los incrementos anteriores. La siguiente tabla conserva la correspondencia histórica de los módulos Android que sirven como referencia para Flutter, sin atribuir a los integrantes commits o tareas individuales no registrados en el historial disponible del Sprint 4.
+</p>
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Team Member (Last Name, First Name)</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">GitHub Username</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Aspecto de referencia</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Carlos Lavado, Ever Giusephi</td>
+<td style="vertical-align: top; padding: 6px;">sephi-dev05</td>
+<td style="vertical-align: top; padding: 6px;">Identity &amp; Access Management; Dashboard &amp; Insights</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Espino Rossi, Victor Manuel</td>
+<td style="vertical-align: top; padding: 6px;">Vmer140</td>
+<td style="vertical-align: top; padding: 6px;">Monitoring Organization; Equipment Condition &amp; Maintenance</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Garcia Cerpa, Braden Raid</td>
+<td style="vertical-align: top; padding: 6px;">BradenGarcia</td>
+<td style="vertical-align: top; padding: 6px;">Alerts &amp; Incidents; Audit &amp; Traceability</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Rojas Gomez, Valeria Alexandra</td>
+<td style="vertical-align: top; padding: 6px;">ValeriaAler</td>
+<td style="vertical-align: top; padding: 6px;">Reporting &amp; Compliance</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Vara Velásquez, Oscar Fernando</td>
+<td style="vertical-align: top; padding: 6px;">varometro159</td>
+<td style="vertical-align: top; padding: 6px;">Sensor Monitoring</td>
+</tr>
+</tbody>
+</table>
+
+#### **4.2.4.3. Sprint Backlog 4**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La siguiente relación vincula funcionalidades presentes en Flutter con historias de usuario previamente documentadas en el Product Backlog. Constituye una relación de trazabilidad funcional; los Work-items, horas, responsables y estados propios del Sprint 4 corresponden al tablero Jira.
+</p>
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">User Story Id</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Title</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Correspondencia en Flutter</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US05</td>
+<td style="vertical-align: top; padding: 6px;">Registrar equipo</td>
+<td style="vertical-align: top; padding: 6px;">Registro de equipos</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US06</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar lista de equipos</td>
+<td style="vertical-align: top; padding: 6px;">Consulta de equipos</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US09</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar valores de temperatura</td>
+<td style="vertical-align: top; padding: 6px;">Lectura de temperatura</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US10</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar valores de humedad</td>
+<td style="vertical-align: top; padding: 6px;">Lectura de humedad</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US13</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar lista de equipos con datos en tiempo real</td>
+<td style="vertical-align: top; padding: 6px;">Listado de monitoreo</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US17</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar datos en dispositivo móvil</td>
+<td style="vertical-align: top; padding: 6px;">Consulta móvil</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US21</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar detalles de una alerta</td>
+<td style="vertical-align: top; padding: 6px;">Detalle de alerta</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US22</td>
+<td style="vertical-align: top; padding: 6px;">Confirmar atención de una alerta</td>
+<td style="vertical-align: top; padding: 6px;">Confirmación de atención</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US25</td>
+<td style="vertical-align: top; padding: 6px;">Configurar límites de alerta por equipo</td>
+<td style="vertical-align: top; padding: 6px;">Correspondencia parcial: configuración de límites por sensor, no por equipo</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US30</td>
+<td style="vertical-align: top; padding: 6px;">Generar reporte por equipo y fecha</td>
+<td style="vertical-align: top; padding: 6px;">Correspondencia parcial: registra metadatos de reporte; no genera archivo ni acredita selección por equipo y fecha</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US32</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar historial de incidentes</td>
+<td style="vertical-align: top; padding: 6px;">Consulta de incidentes</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US33</td>
+<td style="vertical-align: top; padding: 6px;">Exportar archivo de datos</td>
+<td style="vertical-align: top; padding: 6px;">Correspondencia parcial: exportación CSV al portapapeles; no guarda archivo</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US43</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar dashboard</td>
+<td style="vertical-align: top; padding: 6px;">Dashboard operativo</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">US45</td>
+<td style="vertical-align: top; padding: 6px;">Visualizar resumen con totales</td>
+<td style="vertical-align: top; padding: 6px;">Indicadores de la organización</td>
+</tr>
+</tbody>
+</table>
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El seguimiento de las historias se realiza en Jira, mediante el tablero general del proyecto SafeLab.
+</p>
+
+
+<p align="center">
+  <img src="../assets/09-chapter-4/sprint4.png" alt="Sprint Backlog 4 de SafeLab en Jira" width="100%">
+</p>
+
+<p align="center"><i>Figura: Sprint Backlog 4 de SafeLab en Jira.</i></p>
+
+**Board URL:** [SafeLab - Product Backlog](https://ipoundzy.atlassian.net/jira/software/projects/SL/boards/2/backlog)
+
+#### **4.2.4.4. Development Evidence for Sprint Review**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El repositorio <code>safelab-flutter-app</code> contiene el cliente móvil implementado en Dart. La composición de la aplicación reside en <code>lib/app</code>; cada Bounded Context organiza sus componentes funcionales y la carpeta <code>lib/shared</code> reúne contratos, adaptadores HTTP y SQLite, sincronización y componentes de presentación. Se utilizan <code>StatelessWidget</code>, <code>StatefulWidget</code> y <code>setState</code>, sin una biblioteca adicional de gestión de estado.
+</p>
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Bounded Context / componente</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Implementación</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Identity &amp; Access</td>
+<td style="vertical-align: top; padding: 6px;">Inicio de sesión, registro por empresa o invitación, permisos, consola de administración y cierre de sesión.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">User Profiles</td>
+<td style="vertical-align: top; padding: 6px;">Consulta y edición de datos personales.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Subscription &amp; Billing</td>
+<td style="vertical-align: top; padding: 6px;">Consulta de suscripción, plazas y recibos.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Dashboard &amp; Insights</td>
+<td style="vertical-align: top; padding: 6px;">Indicadores de la organización, accesos rápidos y alertas recientes.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Sensor Monitoring</td>
+<td style="vertical-align: top; padding: 6px;">Listado, detalle, búsqueda, filtros, alta, edición de límites y lecturas, eliminación.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Alerts &amp; Incidents</td>
+<td style="vertical-align: top; padding: 6px;">Consulta, reconocimiento, escalamiento, resolución y registro de incidentes según permisos.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Facility &amp; Assets</td>
+<td style="vertical-align: top; padding: 6px;">Consulta de sedes y gestión de equipos.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Equipment Maintenance</td>
+<td style="vertical-align: top; padding: 6px;">Consulta, registro y edición de mantenimientos.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Environmental Compliance</td>
+<td style="vertical-align: top; padding: 6px;">Consulta y cambio de estado de reglas.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Remote Actuation</td>
+<td style="vertical-align: top; padding: 6px;">Comandos remotos simulados; no se controla equipamiento físico.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Reporting &amp; Analytics</td>
+<td style="vertical-align: top; padding: 6px;">Consulta, registro de reportes y exportación CSV de listas; no genera archivos de reporte.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Audit &amp; Traceability</td>
+<td style="vertical-align: top; padding: 6px;">Consulta del registro de auditoría.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Shared</td>
+<td style="vertical-align: top; padding: 6px;">Sincronización, acceso HTTP, copia SQLite, preferencias, exportación y componentes comunes.</td>
+</tr>
+</tbody>
+</table>
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La sesión mantiene el token exclusivamente en memoria y obtiene el espacio de trabajo mediante <code>/integration/bootstrap</code>. La actualización se solicita al navegar, al retornar al primer plano y cada 15 segundos mientras la aplicación está en uso. Cuando falla la conexión, la aplicación permite consultar una copia de solo lectura de sensores, equipos y alertas en <code>safelab_cache.db</code>. La copia se elimina al cerrar sesión, invalidarse la sesión o iniciar nuevamente la aplicación.
+</p>
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El historial de main registra 45 commits del incremento TB2 entre el 30/11 y el 01/12 de 2026 (fechas UTC). La integración final corresponde al pull request #1 desde develop. La tabla presenta los identificadores y mensajes registrados en GitHub; los commits se encuentran en el historial de main, sin atribuir una rama de origen que no se haya comprobado.
+</p>
+
+| Repository | Branch (historial) | Commit Id | Commit Message | Commit Message Body | Committed on (Date UTC) |
+|---|---|---|---|---|---|
+| safelab-flutter-app | main | [d8fe042](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/d8fe042) | chore: add Flutter ignore rules, analysis excludes and lockfile | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [d8fa76d](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/d8fa76d) | chore(android): apply Flutter migrator flags and make gradlew executable | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [7892db1](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/7892db1) | merge(feature): integrate TB2 Flutter project setup into develop | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [cbdd953](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/cbdd953) | build: add http, sqflite and path and require Dart 3.12 | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [6c76334](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/6c76334) | style: format sources with the Dart 3.12 formatter | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [ccf8f1a](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/ccf8f1a) | build(android): declare internet permission and disable backups | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [8f1dd5c](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/8f1dd5c) | feat(shared): add SafeLab API client and error messages | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [8750364](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/8750364) | feat(app): adopt the Android palette with readable contrast | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [dbc8543](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/dbc8543) | feat(app): persist theme and language and add es_419 texts | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [b509e5e](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/b509e5e) | docs: add user flow verification | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [08b8696](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/08b8696) | refactor(app): use the official Flutter localization delegates | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [e4b85b9](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/e4b85b9) | refactor(app): manage shared state with setState | Co-authored-by: Valeria; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [dc2813e](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/dc2813e) | merge(feature): integrate TB2 base and network layer into develop | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [d16cb0c](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/d16cb0c) | feat(identity-access): add the in-memory session and the identity API adapter | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [d681b3a](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/d681b3a) | feat(app): add the navigation destinations by permission | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [5ef25a5](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/5ef25a5) | feat(app): sign in through the API and replace the demo screens | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [4954fbc](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/4954fbc) | docs: describe the session, navigation and UF-01 status | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 30/11/2026 |
+| safelab-flutter-app | main | [4fd2f15](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/4fd2f15) | merge(feature): integrate TB2 session and navigation into develop | Co-authored-by: Valeria | 30/11/2026 |
+| safelab-flutter-app | main | [9649825](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/9649825) | feat(shared): add the data records and the synchronization controller | Co-authored-by: Valeria | 01/12/2026 |
+| safelab-flutter-app | main | [85e8d64](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/85e8d64) | feat(shared): add the record lists, details and dashboard screens | Co-authored-by: Valeria | 01/12/2026 |
+| safelab-flutter-app | main | [201dbbd](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/201dbbd) | feat(app): show live data and keep it up to date | Co-authored-by: Valeria | 01/12/2026 |
+| safelab-flutter-app | main | [6f80be0](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/6f80be0) | docs: describe data updates and the UF-05 and UF-06 status | Co-authored-by: Valeria | 01/12/2026 |
+| safelab-flutter-app | main | [7d89c74](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/7d89c74) | feat(shared): copy the shown records as CSV to the clipboard | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [d847974](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/d847974) | merge(feature): integrate TB2 live data and CSV export into develop | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [3e7041d](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/3e7041d) | feat(shared): store a read-only copy of sensors, equipment and alerts | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [046b7d6](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/046b7d6) | feat: add change requests for alerts, incidents, rules and remote commands | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [8e1937b](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/8e1937b) | feat(app): offer record actions and show saved data when offline | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [f148831](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/f148831) | docs: describe record actions and offline data | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [fe6340c](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/fe6340c) | merge(feature): integrate TB2 offline data and record actions into develop | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [455c055](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/455c055) | feat: add change requests and input rules for organization records | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [6d91b99](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/6d91b99) | feat(app): register, edit and delete records according to permissions | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [442c1ac](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/442c1ac) | docs: describe adding, editing and deleting records | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [0cbc12a](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/0cbc12a) | merge(feature): integrate TB2 record forms into develop | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [2448d3c](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/2448d3c) | feat: add rules and requests for registration, profile and company administration | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [5b15465](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/5b15465) | feat(app): register accounts, edit the profile and manage the company | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [8df1a71](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/8df1a71) | docs: describe registration, profile and company administration | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [c0b6450](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/c0b6450) | merge(feature): integrate TB2 registration and administration into develop | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [8119475](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/8119475) | feat: add platform summaries and rules for the platform administrator | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [ac23a46](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/ac23a46) | feat(app): add the console for the platform administrator | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [4e2753e](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/4e2753e) | feat: add the English draft of the terms | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [a9fc93b](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/a9fc93b) | test: check accessibility guidelines and large text | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [9fcc89f](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/9fcc89f) | docs: describe the platform console and distribution | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [794ea39](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/794ea39) | chore: set version 0.4.0+4 | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [d602905](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/d602905) | merge(feature): integrate TB2 platform console and closing into develop | Co-authored-by: Valeria; Victor Espino; Braden Garcia | 01/12/2026 |
+| safelab-flutter-app | main | [ccec4e3](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app/commit/ccec4e3) | Merge pull request #1 from develop — release: integrate SafeLab Flutter TB2 v0.4.0 into main | Integración de develop mediante PR #1 | 01/12/2026 |
+
+**Repository URL:** [SafeLab Flutter](https://github.com/meditrack-mobile-app-1acc0238-2620-4949/safelab-flutter-app)
+
+
+#### **4.2.4.5. Testing Suite Evidence for Sprint Review**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El proyecto contiene 35 archivos <code>*_test.dart</code> bajo <code>test/</code>. Las pruebas utilizan <code>flutter_test</code> y adaptadores simulados para revisar reglas, estado, presentación y contratos de comunicación sin realizar solicitudes al backend de producción. La copia SQLite se sustituye por una implementación en memoria en las pruebas automatizadas.
+</p>
+
+##### **Unit Tests**
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Test file</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Componente evaluado</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/identity_access/domain/rules_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Reglas de identidad y acceso</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/alerts_incidents/domain/alert_actions_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Acciones de alertas</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/shared/domain/records_csv_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Exportación CSV</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/shared/domain/input_rules_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Validación de entradas</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/identity_access/application/session_service_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Servicio de sesión</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/shared/application/sync_controller_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Controlador de sincronización</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/shared/application/offline_data_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Reglas de consulta sin conexión</td>
+</tr>
+</tbody>
+</table>
+
+##### **Widget Tests & Integration of Client Components**
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Test file</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Componente evaluado</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/identity_access/presentation/login_screen_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Pantalla de inicio de sesión</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/dashboard_insights/dashboard_screen_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Dashboard</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/app/record_entry_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Registro de datos</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/app/record_editing_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Edición de registros</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/app/record_actions_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Acciones de registros</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/app/offline_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Presentación sin conexión</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/app/accessibility_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Accesibilidad</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/shared/application/write_routes_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Rutas de escritura con cliente simulado</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/shared/infrastructure/http/safelab_api_client_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Adaptador HTTP</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/app/registration_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Registro</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/app/administration_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Administración</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">test/app/platform_console_test.dart</td>
+<td style="vertical-align: top; padding: 6px;">Consola de plataforma</td>
+</tr>
+</tbody>
+</table>
+
+##### **Test Results**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La documentación <code>docs/user-flow-verification.md</code> registra pruebas en emulador realizadas el 30/11/2026 con cuentas reales de coordinador bioclínico y técnico de laboratorio. Se comprobó el inicio de sesión, el manejo de credenciales incorrectas, la recuperación de conectividad, la navegación, el cambio de tema e idioma y el cierre de sesión. Con el rol técnico se contrastaron la consulta de sensores, la búsqueda de equipos y la exportación CSV frente al cliente Android. El repositorio no registra ejecuciones de GitHub Actions al momento de la consulta; la captura del resultado de <code>flutter test</code> muestra 307 pruebas aprobadas y un tiempo de ejecución de 40 segundos. No se adjuntó el log completo de la ejecución.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/slide11-flutter-test.png" alt="Resultado de flutter test: 307 pruebas aprobadas." width="100%">
+</p>
+
+<p align="center"><i>Figura: Resultado de flutter test: 307 pruebas aprobadas.</i></p>
+
+#### **4.2.4.6. Execution Evidence for Sprint Review**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La ejecución documentada del cliente Flutter se contrastó con los User Flows UF-01 a UF-07 y el código Android de referencia. La tabla distingue el alcance implementado de las comprobaciones realizadas contra la API.
+</p>
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">User Flow</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Funcionalidad</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Resultado documentado</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">UF-01</td>
+<td style="vertical-align: top; padding: 6px;">Inicio de sesión</td>
+<td style="vertical-align: top; padding: 6px;">Comprobado en emulador con dos roles.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">UF-02</td>
+<td style="vertical-align: top; padding: 6px;">Atender alerta</td>
+<td style="vertical-align: top; padding: 6px;">Implementado; operaciones de escritura sin prueba contra API.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">UF-03</td>
+<td style="vertical-align: top; padding: 6px;">Incidente</td>
+<td style="vertical-align: top; padding: 6px;">Implementado; operaciones de escritura sin prueba contra API.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">UF-04</td>
+<td style="vertical-align: top; padding: 6px;">Límites de sensor</td>
+<td style="vertical-align: top; padding: 6px;">Implementado; operaciones de escritura sin prueba contra API.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">UF-05</td>
+<td style="vertical-align: top; padding: 6px;">Monitoreo</td>
+<td style="vertical-align: top; padding: 6px;">Conteos, lista y detalle coincidieron con Android; actualización al retornar comprobada.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">UF-06</td>
+<td style="vertical-align: top; padding: 6px;">Buscar equipo</td>
+<td style="vertical-align: top; padding: 6px;">Total de resultados, encabezado y filas del CSV coincidieron con Android.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">UF-07</td>
+<td style="vertical-align: top; padding: 6px;">Registrar equipo</td>
+<td style="vertical-align: top; padding: 6px;">Implementado; alta sin prueba contra API.</td>
+</tr>
+</tbody>
+</table>
+
+##### **Identity & Access Management**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La pantalla de acceso admite correo o usuario y contraseña. El registro exige aceptar los términos y condiciones, cuyo contenido se encuentra en versión de borrador.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/slide03-registro-laboratorio.png" alt="Formulario de registro para laboratorio hospitalario." width="35%">
+  <img src="../assets/09-chapter-4/slide03-registro-farmaceutica.png" alt="Formulario de registro para empresa farmacéutica." width="35%">
+</p>
+
+<p align="center"><i>Figura: Formularios de registro por segmento objetivo.</i></p>
+
+##### **Dashboard & Insights**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El dashboard muestra la organización, indicadores, accesos rápidos y alertas recientes según permisos.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/slide08-pantalla1-dashboard.png" alt="Panel principal de SafeLab Flutter." width="35%">
+</p>
+
+<p align="center"><i>Figura: Panel principal de SafeLab Flutter.</i></p>
+
+##### **Sensor Monitoring**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La interfaz permite consultar sensores y sus lecturas; los usuarios autorizados pueden registrar, configurar y eliminar sensores.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/slide08-pantalla2-sensores.png" alt="Consulta de sensores en SafeLab Flutter." width="35%">
+</p>
+
+<p align="center"><i>Figura: Consulta de sensores en SafeLab Flutter.</i></p>
+
+##### **Alerts & Incidents**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El cliente presenta acciones según estado y permiso para reconocer alertas y gestionar incidentes.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/slide10-acciones-alerta.png" alt="Acciones disponibles sobre alertas en SafeLab Flutter." width="35%">
+</p>
+
+<p align="center"><i>Figura: Acciones disponibles sobre alertas en SafeLab Flutter.</i></p>
+
+##### **Facility & Assets / Equipment Maintenance**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El usuario consulta equipos y mantenimientos mediante listas con búsqueda y filtros. Las operaciones de gestión dependen de los permisos.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/slide09-formulario-editar-equipo.png" alt="Formulario de edición de un equipo en SafeLab Flutter." width="35%">
+</p>
+
+<p align="center"><i>Figura: Formulario de edición de un equipo en SafeLab Flutter.</i></p>
+
+##### **Reporting & Analytics**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La exportación convierte los registros visibles a CSV y los copia al portapapeles mediante Clipboard. La generación de reportes registra metadatos, sin crear un archivo descargable.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/slide12-reportes-exportar-csv.png" alt="Reportes y exportación CSV al portapapeles." width="35%">
+</p>
+
+<p align="center"><i>Figura: Reportes y exportación CSV al portapapeles.</i></p>
+
+##### **Offline Data**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La aplicación implementa una copia de solo lectura de sensores, equipos y alertas. Su funcionamiento en SQLite en un dispositivo todavía no está acreditado.
+</p>
+
+##### **Internationalization & Accessibility**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La aplicación utiliza inglés en_US por defecto y español latinoamericano es_419; conserva el tema y el idioma en SQLite. Incluye pruebas de accesibilidad para etiquetas, contraste y áreas táctiles.
+</p>
+
+#### **4.2.4.7. Services Documentation Evidence for Sprint Review**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  SafeLab Flutter utiliza la URL base <code>https://safelab-platform-api.onrender.com/api/v1</code>. El cliente HTTP centraliza las solicitudes y las operaciones de cada módulo se implementan mediante adaptadores de infraestructura. Las rutas siguientes corresponden al código Flutter de esta revisión y no constituyen una nueva especificación OpenAPI ni una ejecución de todos los endpoints.
+</p>
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Bounded Context</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Verbo HTTP</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Endpoint relativo a /api/v1</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Acción</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Parámetros</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Tratamiento en Flutter</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Identity &amp; Access</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/auth/login</code></td>
+<td style="vertical-align: top; padding: 6px;">Inicio de sesión</td>
+<td style="vertical-align: top; padding: 6px;">identifier, password</td>
+<td style="vertical-align: top; padding: 6px;">Lee accessToken</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Identity &amp; Access</td>
+<td style="vertical-align: top; padding: 6px;">GET</td>
+<td style="vertical-align: top; padding: 6px;"><code>/integration/bootstrap</code></td>
+<td style="vertical-align: top; padding: 6px;">Cargar espacio de trabajo</td>
+<td style="vertical-align: top; padding: 6px;">Bearer token</td>
+<td style="vertical-align: top; padding: 6px;">Interpreta datos y permisos</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Identity &amp; Access</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/auth/logout</code></td>
+<td style="vertical-align: top; padding: 6px;">Cerrar sesión</td>
+<td style="vertical-align: top; padding: 6px;">Bearer token</td>
+<td style="vertical-align: top; padding: 6px;">Solicita revocación</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Sensor Monitoring</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/sensormonitoring/sensors</code></td>
+<td style="vertical-align: top; padding: 6px;">Registrar sensor</td>
+<td style="vertical-align: top; padding: 6px;">name, code, facilityId, assetId, type, unit, value, min, max, connection, status</td>
+<td style="vertical-align: top; padding: 6px;">Solicita alta</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Sensor Monitoring</td>
+<td style="vertical-align: top; padding: 6px;">PATCH</td>
+<td style="vertical-align: top; padding: 6px;"><code>/sensormonitoring/sensors/{id}</code></td>
+<td style="vertical-align: top; padding: 6px;">Configurar sensor</td>
+<td style="vertical-align: top; padding: 6px;">name, code, unit, min, max</td>
+<td style="vertical-align: top; padding: 6px;">Solicita actualización</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Sensor Monitoring</td>
+<td style="vertical-align: top; padding: 6px;">PATCH</td>
+<td style="vertical-align: top; padding: 6px;"><code>/sensormonitoring/sensors/{id}/reading</code></td>
+<td style="vertical-align: top; padding: 6px;">Registrar lectura</td>
+<td style="vertical-align: top; padding: 6px;">value</td>
+<td style="vertical-align: top; padding: 6px;">Solicita registro</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Sensor Monitoring</td>
+<td style="vertical-align: top; padding: 6px;">DELETE</td>
+<td style="vertical-align: top; padding: 6px;"><code>/sensormonitoring/sensors/{id}</code></td>
+<td style="vertical-align: top; padding: 6px;">Eliminar sensor</td>
+<td style="vertical-align: top; padding: 6px;">id</td>
+<td style="vertical-align: top; padding: 6px;">Solicita eliminación</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Alerts &amp; Incidents</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/alertsincidents/alerts/{id}/{action}</code></td>
+<td style="vertical-align: top; padding: 6px;">Atender alerta</td>
+<td style="vertical-align: top; padding: 6px;">notes; acknowledge, resolve, escalate</td>
+<td style="vertical-align: top; padding: 6px;">Solicita cambio</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Alerts &amp; Incidents</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/alertsincidents/incidents/{id}/{action}</code></td>
+<td style="vertical-align: top; padding: 6px;">Gestionar incidente</td>
+<td style="vertical-align: top; padding: 6px;">notes</td>
+<td style="vertical-align: top; padding: 6px;">Solicita cambio</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Alerts &amp; Incidents</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/alertsincidents/incidents</code></td>
+<td style="vertical-align: top; padding: 6px;">Crear incidente</td>
+<td style="vertical-align: top; padding: 6px;">title, description, facilityId, severity, status, code</td>
+<td style="vertical-align: top; padding: 6px;">Solicita alta</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Facility &amp; Assets</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/facilityassets/assets</code></td>
+<td style="vertical-align: top; padding: 6px;">Registrar equipo</td>
+<td style="vertical-align: top; padding: 6px;">name, category, facilityId, storageUnit, location, status, responsible, responsibleUserId opcional</td>
+<td style="vertical-align: top; padding: 6px;">Solicita alta</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Facility &amp; Assets</td>
+<td style="vertical-align: top; padding: 6px;">PATCH / DELETE</td>
+<td style="vertical-align: top; padding: 6px;"><code>/facilityassets/assets/{id}</code></td>
+<td style="vertical-align: top; padding: 6px;">Editar o eliminar equipo</td>
+<td style="vertical-align: top; padding: 6px;">id; campos de edición para PATCH</td>
+<td style="vertical-align: top; padding: 6px;">Solicita cambio</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Equipment Maintenance</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/equipmentmaintenance/records</code></td>
+<td style="vertical-align: top; padding: 6px;">Registrar mantenimiento</td>
+<td style="vertical-align: top; padding: 6px;">type, notes, date, equipmentId, status, responsible, facilityId</td>
+<td style="vertical-align: top; padding: 6px;">Solicita alta</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Equipment Maintenance</td>
+<td style="vertical-align: top; padding: 6px;">PATCH</td>
+<td style="vertical-align: top; padding: 6px;"><code>/equipmentmaintenance/records/{id}</code></td>
+<td style="vertical-align: top; padding: 6px;">Editar mantenimiento</td>
+<td style="vertical-align: top; padding: 6px;">status, notes, responsible</td>
+<td style="vertical-align: top; padding: 6px;">Solicita cambio</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Environmental Compliance</td>
+<td style="vertical-align: top; padding: 6px;">PATCH</td>
+<td style="vertical-align: top; padding: 6px;"><code>/environmentalcompliance/rules/{id}</code></td>
+<td style="vertical-align: top; padding: 6px;">Cambiar estado de regla</td>
+<td style="vertical-align: top; padding: 6px;">status</td>
+<td style="vertical-align: top; padding: 6px;">Solicita cambio</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Remote Actuation</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/remoteactuation/actuators/{id}/commands</code></td>
+<td style="vertical-align: top; padding: 6px;">Enviar comando simulado</td>
+<td style="vertical-align: top; padding: 6px;">command</td>
+<td style="vertical-align: top; padding: 6px;">Solicita comando</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Reporting &amp; Analytics</td>
+<td style="vertical-align: top; padding: 6px;">POST</td>
+<td style="vertical-align: top; padding: 6px;"><code>/reportinganalytics/reports</code></td>
+<td style="vertical-align: top; padding: 6px;">Registrar reporte</td>
+<td style="vertical-align: top; padding: 6px;">title, type, format, status, facilityId</td>
+<td style="vertical-align: top; padding: 6px;">Solicita registro</td>
+</tr>
+</tbody>
+</table>
+
+##### **Deployed Documentation**
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Recurso</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">URL</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">SafeLab Platform API</td>
+<td style="vertical-align: top; padding: 6px;"><a href="https://safelab-platform-api.onrender.com/">Render Web Service</a></td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Health check</td>
+<td style="vertical-align: top; padding: 6px;"><a href="https://safelab-platform-api.onrender.com/api/v1/health">/api/v1/health</a></td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Swagger UI (ruta documentada previamente)</td>
+<td style="vertical-align: top; padding: 6px;"><a href="https://safelab-platform-api.onrender.com/swagger-ui.html">Swagger UI</a></td>
+</tr>
+</tbody>
+</table>
+
+##### **Documentation Interaction**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El Sprint 4 reutiliza los contratos RESTful del backend de SafeLab. Las siguientes capturas de Swagger UI, registradas en el Sprint 2 y reutilizadas en el Sprint 3, muestran la estructura de la documentación, la autorización y las operaciones de consulta y gestión que sirven de referencia al cliente Flutter.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/sprint2/swagger-overview.png" alt="Vista general de Swagger UI y agrupación de recursos RESTful." width="100%">
+</p>
+
+<p align="center"><i>Figura: Vista general de Swagger UI y agrupación de recursos RESTful.</i></p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/sprint2/swagger-login-authorize.png" alt="Inicio de sesión y autorización Bearer en la documentación interactiva." width="100%">
+</p>
+
+<p align="center"><i>Figura: Inicio de sesión y autorización Bearer en la documentación interactiva.</i></p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/sprint2/swagger-get-alerts.png" alt="Ejemplo de respuesta autorizada en la documentación de servicios." width="100%">
+</p>
+
+<p align="center"><i>Figura: Ejemplo de respuesta autorizada en la documentación de servicios.</i></p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/sprint2/swagger-get-assets.png" alt="Consulta de equipos que aportan información al monitoreo operativo." width="100%">
+</p>
+
+<p align="center"><i>Figura: Consulta de equipos que aportan información al monitoreo operativo.</i></p>
+
+#### **4.2.4.8. Software Deployment Evidence for Sprint Review**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La configuración de Flutter utiliza el identificador Android <code>pe.edu.upc.safelab.flutter</code> y la versión <code>0.4.0+4</code>. El proyecto mantiene la infraestructura publicada en incrementos anteriores y dispone de instrucciones de compilación y distribución en <code>docs/distribution.md</code>.
+</p>
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Producto</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Plataforma</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Configuración / evidencia disponible</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Landing Page</td>
+<td style="vertical-align: top; padding: 6px;">GitHub Pages</td>
+<td style="vertical-align: top; padding: 6px;">Publicación documentada en incrementos anteriores.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Backend</td>
+<td style="vertical-align: top; padding: 6px;">Render</td>
+<td style="vertical-align: top; padding: 6px;">API HTTPS configurada en Flutter.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Base de datos</td>
+<td style="vertical-align: top; padding: 6px;">Neon PostgreSQL</td>
+<td style="vertical-align: top; padding: 6px;">Persistencia remota documentada en AV2.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Android nativo</td>
+<td style="vertical-align: top; padding: 6px;">GitHub Releases</td>
+<td style="vertical-align: top; padding: 6px;">Etiqueta av2-v2.5.3 como referencia del cliente Flutter.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Flutter</td>
+<td style="vertical-align: top; padding: 6px;">Android / Firebase App Distribution</td>
+<td style="vertical-align: top; padding: 6px;">Configuración del paquete y procedimiento de compilación y distribución documentados.</td>
+</tr>
+</tbody>
+</table>
+
+##### **Existing Web Services Deployment**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La infraestructura del backend se conserva respecto de los incrementos anteriores. La figura de configuración de despliegue corresponde al Sprint 1 y se complementa con la configuración Render y Neon documentada en el Sprint 2. No representa un nuevo despliegue del backend durante TB2.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/software-deployment-configuration.png" alt="Configuración de despliegue de SafeLab mostrando la Landing Page publicada en GitHub Pages y el servicio SafeLab Platform API configurado en Render." width="100%">
+</p>
+
+<p align="center"><i>Figura: Configuración de despliegue de los productos digitales de SafeLab.</i></p>
+
+##### **Flutter Build & Distribution**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El procedimiento documentado utiliza JDK 21 y requiere instalar las dependencias, analizar el código, ejecutar las pruebas y construir el APK. El artefacto generado por el procedimiento corresponde a <code>build/app/outputs/flutter-apk/app-release.apk</code>. La configuración de esta entrega utiliza firma de depuración.
+</p>
+
+```bash
+flutter pub get
+flutter analyze
+flutter test
+flutter build apk --release
+```
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  Para la distribución se registra el identificador de paquete en Firebase App Distribution, se carga el APK y se asignan los testers. La distribución de los clientes móviles se documenta mediante las evidencias de Firebase App Distribution.
+</p>
+
+
+##### **App Distribution**
+
+
+<p align="center">
+  <img src="../assets/09-chapter-4/firebase-app-distribution-android.png" alt="Distribución de SafeLab Mobile App mediante Firebase App Distribution" width="100%">
+</p>
+
+<p align="center"><i>Figura: Distribución de SafeLab Mobile App mediante Firebase App Distribution.</i></p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/firebase-app-distribution-flutter.png" alt="Distribución de SafeLab Flutter mediante Firebase App Distribution" width="100%">
+</p>
+
+<p align="center"><i>Figura: Distribución de SafeLab Flutter mediante Firebase App Distribution.</i></p>
+
+#### **4.2.4.9. Team Collaboration Insights during Sprint**
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  La separación funcional del cliente Flutter conserva los Bounded Contexts del producto y facilita identificar las responsabilidades técnicas de cada módulo. Los componentes compartidos de sesión, sincronización, acceso HTTP y almacenamiento local permiten reutilizar reglas entre las distintas pantallas. La correspondencia con la implementación Android se documenta en <code>docs/user-flow-verification.md</code>.
+</p>
+
+<table border="1" style="width: 100%; border-collapse: collapse; page-break-inside: auto; overflow-wrap: anywhere;">
+<thead>
+<tr>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Insight</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Evidencia disponible</th>
+<th style="text-align: center; vertical-align: middle; padding: 6px;">Aplicación al cierre del producto</th>
+</tr>
+</thead>
+<tbody>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Reutilización de contratos REST</td>
+<td style="vertical-align: top; padding: 6px;">Adaptadores por Bounded Context y cliente HTTP compartido.</td>
+<td style="vertical-align: top; padding: 6px;">Mantener rutas y permisos coherentes entre ambos clientes.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Validación de equivalencia funcional</td>
+<td style="vertical-align: top; padding: 6px;">Comparación de UF-01 a UF-07 con Android y pruebas de lectura en emulador.</td>
+<td style="vertical-align: top; padding: 6px;">Contrastar las operaciones de escritura y los cambios entre clientes.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Separación de reglas y presentación</td>
+<td style="vertical-align: top; padding: 6px;">SessionService, SyncController, OfflineData y componentes de interfaz.</td>
+<td style="vertical-align: top; padding: 6px;">Facilitar pruebas aisladas y mantener la consistencia de los módulos.</td>
+</tr>
+<tr style="page-break-inside: avoid;">
+<td style="vertical-align: top; padding: 6px;">Continuidad de consulta ante fallos</td>
+<td style="vertical-align: top; padding: 6px;">Adaptador SQLite y pruebas con caché simulada.</td>
+<td style="vertical-align: top; padding: 6px;">Comprobar persistencia y recuperación en dispositivo físico.</td>
+</tr>
+</tbody>
+</table>
+
+<p
+  style="text-align: justify;
+         text-indent: 0.5in;
+         line-height: 1.5;
+         margin: 0 0 12px 0;
+         orphans: 2;
+         widows: 2;">
+  El historial de main contiene 45 commits del incremento TB2, con Oscar Vara como autor principal. Los mensajes registran 44 coautorías de Valeria Rojas, 38 de Victor Espino y 39 de Braden Garcia. Giusephi Carlos figura como autor del prototipo Flutter de AV2, pero no como autor o coautor en este conjunto de commits TB2. La coautoría registra participación conjunta y no determina por sí sola la carga de trabajo individual ni el cumplimiento de cada User Story.
+</p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/insights-flutter-commits.png" alt="Historial de commits del repositorio safelab-flutter-app." width="100%">
+</p>
+
+<p align="center"><i>Figura: Historial de commits de la aplicación Flutter en GitHub Insights.</i></p>
+
+<p align="center">
+  <img src="../assets/09-chapter-4/insights-flutter-contributors.png" alt="Contribuciones de los integrantes del equipo en el repositorio safelab-flutter-app." width="100%">
+</p>
+
+<p align="center"><i>Figura: Contribuciones de los integrantes del equipo durante el Sprint 4.</i></p>
+
 ## **4.3. Validation Interviews**
 
 <p
