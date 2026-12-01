@@ -265,4 +265,120 @@
     <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de Aspect Leaders and Collaborators, Services Documentation Evidence y Software Deployment Evidence for Sprint Review, consolidando evidencias reales de servicios, colaboración y despliegue del Sprint 1.</td>
   </tr>
 
+  <!-- AV2 / Sprint 2 - Versiones 3.0.x -->
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.1</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">06/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de Sprint Planning 2 con el objetivo del Sprint, la selección de User Stories y la organización de las responsabilidades del equipo para la entrega AV2.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.2</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">06/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de la refactorización de SafeLab Platform API y de la integración de los servicios RESTful utilizados por las aplicaciones móvil y web.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.3</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">06/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Incorporación de Testing Suite Evidence for Sprint Review mediante la descripción de las pruebas unitarias correspondientes a los servicios de alertas e incidentes.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.4</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">07/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Registro de los avances de refactorización de la aplicación móvil nativa, incluyendo autenticación, multitenencia y autorización basada en roles (RBAC).</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.5</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">07/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Elaboración de Aspect Leaders and Collaborators del Sprint 2, identificando los roles de liderazgo y colaboración para los aspectos incluidos en AV2.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.6</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">07/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Organización y documentación de Sprint Backlog 2, relacionando las User Stories con sus tareas, responsables, estimaciones y estados de avance.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.7</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">08/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de la documentación técnica del backend sobre persistencia en PostgreSQL, migraciones Flyway y uso del perfil JSON Server en el entorno de desarrollo.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.8</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">08/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Preparación de Execution Evidence del Sprint 2 mediante la recopilación de capturas de las pantallas principales de la aplicación móvil SafeLab.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.9</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">08/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Documentación de los escenarios de pruebas de integración de la API para verificar la interacción entre los servicios de alertas e incidentes.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.10</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">08/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Incorporación de evidencias sobre la refactorización de la aplicación web y su integración con los contratos RESTful del backend de SafeLab.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.11</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">09/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de Services Documentation Evidence con la explicación de endpoints RESTful, contratos OpenAPI y capturas de su documentación en Swagger.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.12</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">09/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión del Product Backlog y sus evidencias en Jira para mantener la correspondencia entre la planificación del Sprint 2, las historias priorizadas y la documentación del informe.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.13</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">09/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Consolidación de Development Evidence for Sprint Review, relacionando los avances de Mobile, Web y API con las versiones integradas y sus repositorios de código.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.14</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">09/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Garcia Cerpa, Braden Raid</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Registro de pruebas de aceptación basadas en BDD para la User Story US62 y organización de sus resultados en la sección Testing Suite Evidence del Sprint 2.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.15</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">10/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Desarrollo del diseño de entrevistas de validación, definiendo las tareas y los flujos de interacción a evaluar en la aplicación móvil y la Landing Page.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.16</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">10/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Vara Velásquez, Oscar Fernando</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Descripción de los recorridos de navegación y funcionalidades visibles en las capturas, vinculando Execution Evidence con los resultados funcionales del Sprint 2.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.17</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">10/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Carlos Lavado, Ever Giusephi</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización de Software Deployment Evidence con la configuración de publicación y las verificaciones de integración consideradas para los productos de SafeLab.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.18</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">11/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Espino Rossi, Victor Manuel</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Revisión de contraste visual, Style Guidelines e Information Architecture en el capítulo III para mantener consistencia con las funcionalidades documentadas en AV2.</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">3.0.19</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">11/11/2026</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: center;">Rojas Gomez, Valeria Alexandra</td>
+    <td style="border: 1px solid #777; padding: 8px; text-align: justify;">Actualización del Student Outcome 7 con las acciones y reflexiones individuales de AV2 para ambos criterios específicos, junto con las conclusiones grupales y las conclusiones generales de la entrega.</td>
+  </tr>
+
 </table>

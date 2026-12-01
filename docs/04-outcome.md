@@ -37,6 +37,10 @@
       <br>
         Durante la TB, actualicé mis conocimientos sobre Software Configuration Management, Git/GitHub, GitFlow, convenciones de código y procesos de despliegue. Verifiqué la correspondencia entre la documentación y los repositorios reales del proyecto, además de revisar la coherencia de los artefactos relacionados con DDD, Bounded Contexts y C4 Model.
       <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, actualicé mis conocimientos sobre integración de aplicaciones móviles y web con servicios RESTful al refactorizar la aplicación móvil e incorporar autenticación, multitenencia y control de acceso basado en roles (RBAC). También reforcé el uso de PostgreSQL y Flyway para gestionar la persistencia y las migraciones del backend, junto con la configuración de JSON Server para escenarios de desarrollo. Apliqué estos conocimientos en la integración de los componentes de SafeLab y en la elaboración de las evidencias de desarrollo y despliegue del Sprint 2, vinculando los cambios técnicos con el informe y los repositorios del proyecto.
+      <br><br>
       <hr>
         <b>Espino Rossi, Victor Manuel</b>
       <br><br>
@@ -47,6 +51,10 @@
         <b><i>TB1</i></b>
       <br>
         Durante la TB1, actualicé y apliqué mis conocimientos sobre Product Design, Style Guidelines, Information Architecture, SEO y documentación de servicios y despliegue, buscando mantener consistencia entre el Landing Page y las aplicaciones móviles.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reforcé mis conocimientos sobre planificación colaborativa y trazabilidad de responsabilidades al elaborar la matriz Aspect Leaders and Collaborators (LACX) del Sprint 2. Profundicé en OpenAPI y Swagger para documentar y registrar evidencias de los servicios RESTful. Asimismo, apliqué criterios de contraste visual, Style Guidelines e Information Architecture en la revisión del capítulo III, procurando que las decisiones de diseño y los contratos de los servicios resultaran comprensibles y consistentes con las funcionalidades de SafeLab.
       <br><br>
       <hr>
         <b>Garcia Cerpa, Braden Raid</b>
@@ -59,6 +67,10 @@
       <br>
         Durante la TB1, profundicé mis conocimientos sobre investigación de usuarios, análisis cuantitativo de entrevistas, sistemas de búsqueda y navegación, pruebas de software y validación heurística, aplicándolos en las evidencias correspondientes al Sprint.
       <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, profundicé mis conocimientos de aseguramiento de la calidad al preparar las evidencias de pruebas de la SafeLab Platform API. Revisé el propósito y la aplicación de las pruebas unitarias, de integración y de aceptación basadas en BDD, y relacioné sus resultados con los servicios de alertas e incidentes de la User Story US62. Este trabajo me permitió fortalecer la documentación de escenarios comprobables y la organización de resultados para la sección Testing Suite Evidence del Sprint 2.
+      <br><br>
       <hr>
         <b>Rojas Gomez, Valeria Alexandra</b>
       <br><br>
@@ -69,6 +81,10 @@
         <b><i>TB1</i></b>
       <br>
         Durante la TB1, reforcé mis conocimientos sobre Scrum mediante la elaboración del Sprint Planning, definiendo el Sprint Goal, la capacidad del equipo y las User Stories seleccionadas para el sprint. Asimismo, apliqué conceptos de diseño UX/UI en el avance de las pantallas de la aplicación móvil y de la Landing Page, buscando mantener coherencia entre los requisitos definidos y la interfaz propuesta.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, amplié mis conocimientos de gestión ágil al elaborar el Sprint Planning 2, organizar el Sprint Backlog 2 y actualizar el Product Backlog con evidencias en Jira. Reforcé la relación entre objetivos del Sprint, User Stories, tareas y responsables, además de diseñar las entrevistas de validación previstas para la solución. También actualicé la sección Student Outcome y las conclusiones, integrando los avances documentados en el informe de SafeLab para mantener la trazabilidad entre planificación, actividades y resultados.
       <br><br>
       <hr>
         <b>Vara Velásquez, Oscar Fernando</b>
@@ -81,6 +97,10 @@
       <br>
         Durante la TB1, actualicé y apliqué mis conocimientos sobre Mobile UX/UI mediante la elaboración y revisión de wireframes, wireflows, mock-ups, User Flow Diagrams y prototipos, manteniendo trazabilidad con los User Personas y sus necesidades.
       <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reforcé mis conocimientos sobre evaluación funcional y documentación de aplicaciones móviles al preparar la sección Execution Evidence del Sprint 2. Revisé las pantallas principales de SafeLab, sus recorridos de navegación y las funcionalidades disponibles para seleccionar y describir capturas representativas de la ejecución. Esta actividad me permitió vincular las evidencias visuales con las funcionalidades trabajadas en el Sprint y mejorar la forma de comunicar los resultados alcanzados en la aplicación móvil.
+      <br><br>
     </td>
     <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
         <b><i>AV1</i></b>
@@ -90,6 +110,10 @@
         <b><i>TB1</i></b>
       <br>
         Durante la TB1, actualizamos y aplicamos nuestros conocimientos técnicos, metodológicos y de diseño para corregir artefactos previos y desarrollar los nuevos contenidos del proyecto. Logramos fortalecer la relación entre investigación, requisitos, UX/UI, planificación, implementación, pruebas y despliegue, aplicando directamente lo aprendido en los artefactos y evidencias desarrollados durante el Sprint.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, como equipo actualizamos conocimientos de integración móvil y web con servicios RESTful, autenticación y RBAC, persistencia con PostgreSQL y Flyway, documentación mediante OpenAPI/Swagger, pruebas unitarias, de integración y de aceptación BDD, y evaluación funcional de la interfaz móvil. También reforzamos la planificación ágil mediante Sprint Planning, Sprint Backlog y el seguimiento en Jira, junto con la revisión de diseño y la preparación de entrevistas de validación. Estas actividades se reflejaron en los artefactos y evidencias del Sprint 2 y nos permitieron conectar la implementación técnica, su comprobación y su documentación con las responsabilidades asignadas a cada integrante.
       <br><br>
     </td>
   </tr>
@@ -109,6 +133,10 @@
       <br>
         Durante la TB1, reconocí la necesidad de mantener actualizados mis conocimientos sobre gestión de configuración, versionamiento, branching y despliegue, debido a que los repositorios y la implementación evolucionan continuamente durante el proyecto.
       <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocí que integrar varios productos de software exige mantener un aprendizaje permanente sobre seguridad, autenticación, autorización, persistencia y compatibilidad de servicios. La refactorización de las aplicaciones y del backend me mostró la importancia de revisar continuamente los contratos RESTful, las migraciones de base de datos y la configuración de despliegue. Por ello, considero necesario seguir profundizando en pruebas automatizadas, integración continua y administración segura de entornos para que las siguientes versiones de SafeLab sean verificables y mantenibles.
+      <br><br>
       <hr>
         <b>Espino Rossi, Victor Manuel</b>
       <br><br>
@@ -119,6 +147,10 @@
         <b><i>TB1</i></b>
       <br>
         Durante la TB1, reconocí la importancia de continuar aprendiendo y revisando principios de diseño, arquitectura de información y documentación técnica para mantener coherencia entre las diferentes experiencias digitales de la solución.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, comprendí que documentar servicios y mantener coherencia entre interfaces requiere actualizar constantemente los conocimientos técnicos y de diseño. El trabajo con Swagger, la matriz LACX y las revisiones de contraste y arquitectura de información me mostró que los contratos de la API, las responsabilidades y los criterios de usabilidad pueden cambiar durante cada Sprint. Por ello, identifiqué la necesidad de seguir aprendiendo sobre accesibilidad, especificaciones OpenAPI y documentación trazable para contribuir a entregas más claras y consistentes.
       <br><br>
       <hr>
         <b>Garcia Cerpa, Braden Raid</b>
@@ -131,6 +163,10 @@
       <br>
         Durante la TB1, reconocí que las decisiones de diseño y desarrollo deben actualizarse permanentemente a partir de nuevas entrevistas, validaciones, evaluaciones heurísticas y resultados de pruebas.
       <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocí que la calidad del software no puede garantizarse con una única clase de prueba ni con evidencias aisladas. La revisión de pruebas unitarias, de integración y de aceptación BDD de los servicios de alertas e incidentes me permitió comprender la importancia de actualizar los escenarios conforme evolucionan las reglas de negocio y los endpoints. Esta experiencia reforzó mi interés por continuar aprendiendo automatización de pruebas, diseño de casos límite y validación de integraciones para detectar fallos antes de cada entrega.
+      <br><br>
       <hr>
         <b>Rojas Gomez, Valeria Alexandra</b>
       <br><br>
@@ -141,6 +177,10 @@
         <b><i>TB1</i></b>
       <br>
        Durante la TB1, reconocí la importancia de continuar fortaleciendo mis conocimientos tanto en gestión ágil como en diseño y desarrollo de interfaces. El trabajo realizado en el Sprint Planning y en las interfaces de la aplicación y Landing Page me permitió identificar que estos elementos deben revisarse y ajustarse continuamente conforme avanza el proyecto y se validan las funcionalidades planteadas.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocí que la planificación de un Sprint debe revisarse a medida que evolucionan las funcionalidades y aparecen nuevas evidencias de implementación y validación. La actualización de Jira, la organización del Sprint Backlog, el diseño de entrevistas y la redacción del Student Outcome me mostraron la necesidad de perfeccionar continuamente la estimación, la priorización y el seguimiento del trabajo colaborativo. Por ello, considero importante seguir aprendiendo prácticas de gestión ágil y técnicas de validación con usuarios para mantener decisiones fundamentadas durante el proyecto.
       <br><br>
       <hr>
         <b>Vara Velásquez, Oscar Fernando</b>
@@ -153,6 +193,10 @@
       <br>
         Durante la TB1, comprendí que el diseño UX/UI es un proceso iterativo que requiere aprendizaje continuo, debido a que los flujos, prototipos e interfaces deben ajustarse según las necesidades y resultados identificados durante el desarrollo
       <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocí que demostrar una funcionalidad móvil exige comprender tanto su comportamiento como la experiencia del usuario y la evidencia necesaria para explicarla. La selección de pantallas, la revisión de recorridos y la documentación de la ejecución me mostraron que las interfaces deben comprobarse nuevamente cuando se integran nuevos servicios o se modifica la navegación. Por ello, identifiqué la necesidad de continuar aprendiendo pruebas de aplicaciones móviles, accesibilidad y técnicas de documentación audiovisual que permitan comunicar resultados verificables.
+      <br><br>
     </td>
     <td style="border: 1px solid #777; padding: 10px; text-align: justify; vertical-align: top;">
         <b><i>AV1</i></b>
@@ -162,6 +206,10 @@
         <b><i>TB1</i></b>
       <br>
         Durante la TB1, reconocimos que nuestro desarrollo profesional en Ingeniería de Software requiere aprendizaje continuo y autónomo. Las correcciones realizadas a partir de AV1 y las nuevas responsabilidades de TB1 nos permitieron investigar, reforzar y aplicar conocimientos en distintas áreas, comprendiendo que debemos mantenernos actualizados para responder adecuadamente a los cambios, necesidades y desafíos que aparecen durante el ciclo de vida de una solución de software.
+      <br><br>
+        <b><i>AV2</i></b>
+      <br>
+        Durante la AV2, reconocimos que el aprendizaje permanente es indispensable cuando el proyecto avanza desde el diseño hacia la integración, las pruebas y la validación de una solución funcional. Las responsabilidades del Sprint 2 hicieron evidente que debemos actualizar conocimientos de seguridad y persistencia, documentación de APIs, accesibilidad, pruebas BDD, gestión ágil y evaluación móvil, y contrastarlos con las evidencias de cada entrega. Como equipo concluimos que la mejora continua requiere distribuir el aprendizaje entre los integrantes, revisar de forma crítica lo implementado y ajustar tanto los artefactos como las prácticas de trabajo para los siguientes Sprints.
       <br><br>
     </td>
   </tr>
