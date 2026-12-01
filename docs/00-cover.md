@@ -125,7 +125,7 @@
   </p>
 
   <p style="text-align: center;">
-    <b>Octubre 2026</b>
+    <b>Diciembre 2026</b>
   </p>
 
 </div>
